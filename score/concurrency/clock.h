@@ -15,6 +15,7 @@
 
 #include <chrono>
 #include <mutex>
+#include <exception>
 
 namespace score
 {
