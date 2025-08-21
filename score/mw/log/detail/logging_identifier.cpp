@@ -13,6 +13,7 @@
 #include "score/mw/log/detail/logging_identifier.h"
 
 #include <cstring>
+#include <algorithm>
 
 namespace score
 {
